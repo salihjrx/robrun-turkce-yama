@@ -1,0 +1,13 @@
+__pycache__/
+build/
+dist/
+# the player's own files and logs (created at run time)
+cevirmen/ayarlar.json
+cevirmen/ek_sozluk.json
+cevirmen/olay_kaydi.txt*
+cevirmen/hata_kaydi.txt
+cevirmen/bilinmeyenler.json
+cevirmen/bulanik_eslesmeler.json
+cevirmen/paket_testi.txt
+cevirmen/son_kare.txt
+cevirmen/test.png

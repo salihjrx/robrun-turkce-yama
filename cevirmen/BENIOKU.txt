@@ -1,0 +1,33 @@
+ROB RUN TÜRKÇE ÇEVİRİ (ekran çevirmeni) - v{SURUM}
+==================================================
+
+NE YAPAR?
+Oyunun dosyalarına DOKUNMAZ. Ekrandaki İngilizce yazıları okur ve Türkçesini
+oyunun üstüne yazar. Oyunun hile koruması (Easy Anti-Cheat) dosya değişikliğine
+izin vermediği için bu yöntem kullanıldı; oyunla ilgili hiçbir şeyi değiştirmez.
+
+KURULUM YOK, ÇİFT TIKLA ÇALIŞTIR
+1. Zip'i bir klasöre çıkar (örneğin Masaüstü). Zip'in içinden çalıştırma, önce çıkar.
+2. ROBRUN_Turkce_Ceviri.exe dosyasına çift tıkla.
+   - Windows "Bilgisayarınız korundu" derse: "Ek bilgi" > "Yine de çalıştır".
+     (Program imzasız olduğu için bu uyarı çıkar, zararlı bir şey yok.)
+3. Oyunda şu iki ayarı yap:
+   - Dil: English
+   - Ekran modu: Kenarlıksız Pencere (Borderless). Tam ekranda çeviri görünmez.
+
+KISAYOLLAR (oyun içinde)
+  F7  = Paneli aç / kapat (ayarlar, sözlük, çevrilemeyenler)
+  F8  = Çeviriyi aç / kapat
+  F9  = (basılı tut) İngilizce aslını göster
+  F10 = Çevirmeni tamamen kapat
+
+NOTLAR
+- Program saatin yanındaki ay-yıldızlı simgede çalışır; sağ tıklayıp kapatabilirsin.
+- Türkçe yazılar ekran görüntülerinde görünmez (bilerek, kendi yazısını okumasın diye).
+- Yanlış bulduğun bir çeviriyi F7 > Sözlük sekmesinden kendin düzeltebilirsin.
+- Ayarların ve kendi eklediğin çeviriler: %LOCALAPPDATA%\ROBRUN_TR klasöründe durur.
+- Oyunda büyük harflerde "I" eksik görünüyorsa (SETT NGS gibi): Windows Ayarları >
+  Zaman ve dil > Dil ve bölge > Bölgesel biçim = "İngilizce (ABD)".
+- Windows 10 veya 11 gerekir.
+- Gayriresmi hayran çalışmasıdır; oyunun yapımcılarıyla ilgisi yoktur.
+  Kullanım riski kullanıcıya aittir.
